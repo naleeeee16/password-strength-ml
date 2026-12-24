@@ -1,0 +1,13 @@
+# Dataset and derived files (the dataset contains real leaked passwords)
+data/*
+!data/README.md
+
+# Too large for GitHub (431 MB), produced by notebooks/3_models.ipynb
+models/random_forest.pkl
+
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.log
+.idea/
+.vscode/

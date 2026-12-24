@@ -1,0 +1,13 @@
+model,config,val_F1_full_scale,trenutni,usvojen
+Decision Tree,depth=10 (staro),0.5799,True,False
+Decision Tree,depth=15,0.5976,False,False
+Decision Tree,depth=20 (novo),0.6095,False,True
+Logisticka regresija,C=1 (trenutno),0.5383,True,False
+Logisticka regresija,C=10,0.5417,False,False
+LinearSVC,C=1 (trenutno),0.5509,True,False
+LinearSVC,C=10,0.5517,False,False
+Random Forest,leaf=2 (trenutno),0.6722,True,False
+Random Forest,"depth=30,leaf=2",0.6434,False,False
+Random Forest,leaf=1,0.6749,False,False
+XGBoost,depth=6 (staro),0.6473,True,False
+XGBoost,depth=8 (novo),0.6595,False,True

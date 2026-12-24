@@ -1,0 +1,8 @@
+,accuracy,f1_macro,weak_recall,medium_recall,strong_recall
+Baseline-Majority,0.742,0.284,0.0,1.0,0.0
+Baseline-RuleBased,1.0,1.0,1.0,1.0,1.0
+Logistic Regression,1.0,1.0,1.0,1.0,1.0
+Decision Tree,1.0,1.0,1.0,1.0,1.0
+Random Forest,1.0,1.0,1.0,1.0,1.0
+XGBoost,1.0,1.0,1.0,1.0,1.0
+LinearSVC,0.996,0.995,0.998,0.996,0.999
